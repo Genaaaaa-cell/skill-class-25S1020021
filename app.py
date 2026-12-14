@@ -14,11 +14,12 @@ def dang_ky(ma_lop, ma_sv):
             l["ds_sv"].append(ma_sv)
             return True
     return False
-
 def xem_lop():
     tong_hoc_phi = 0
     for l in lop:
-        tong_hoc_phi += len(l["ds_sv"]) * HOC_PHI
+        so_dk = len(l["ds_sv"])
+        print(f"{l['ma']} - {l['ten']} - Đã ĐK: {so_dk}/{l['si_so']}")
+        tong_hoc_phi += so_dk * HOC_PHI
     return tong_hoc_phi
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
